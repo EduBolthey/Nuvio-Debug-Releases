@@ -1,0 +1,27 @@
+Nuvio-Debug Third-Party Notices & Attributions
+==============================================
+
+Nuvio-Debug is distributed under the GNU General Public License v3.0 (see LICENSE).
+
+This project incorporates libraries, codecs, and open-source technologies from:
+
+1. libmpv / MPVKit
+   - Hardware & software video rendering core for Windows x64 (libmpv-2.dll) and Android (libmpv.so).
+   - Reference: https://github.com/mpvkit/MPVKit
+
+2. AndroidX Media3 / ExoPlayer
+   - Adaptive streaming, track selection, and subtitle decoding on Android.
+   - License: Apache License 2.0.
+
+3. libtorrent4j
+   - Sequential P2P torrent streaming engine across Windows x64 and Android.
+
+4. QuickJS / quickjs-kt
+   - Embedded JavaScript scraper and plugin execution runtime.
+
+5. Kotlin Multiplatform & Compose Multiplatform / Skiko
+   - Shared cross-platform UI and runtime framework (JetBrains).
+   - License: Apache License 2.0.
+
+6. Metadata & Sync Integrations
+   - TMDB, IMDb non-commercial datasets, Trakt, IntroDB, MDBList, Premiumize, Torbox, and Supabase.
